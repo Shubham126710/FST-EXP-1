@@ -1,12 +1,79 @@
 header {
-  background: linear-gradient(135deg, #667eea, #f0f626);
-  color: white;
-  padding: 2rem;
-  text-align: center;
+  background: var(--white);
+  padding: 1rem 2rem;
+  margin: 1rem 1rem 2rem 1rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid var(--text);
+  color: var(--text);
 }
 
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+header .container {
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+  background: transparent;
+  width: auto;
+  min-height: auto;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--text);
+  transform: rotate(-2deg);
+}
+
+header p {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: -5px;
+  transform: rotate(-2deg);
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+@media (min-width: 768px) {
+  nav {
+    margin-top: 0;
+  }
+}
+
+nav a {
+  background: var(--accent);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: 2px solid var(--text);
+  box-shadow: 2px 2px 0 var(--text);
+  text-decoration: none;
+}
+
+nav a:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--text);
+  text-decoration: none;
+  background: #ffe03d;
+}
+
+/* Theme toggle button specific adjustments if needed */
+header button {
+  margin-left: 1rem;
+  padding: 0.5rem;
+  background: var(--text);
+  color: var(--white);
 }

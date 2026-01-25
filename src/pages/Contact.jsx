@@ -29,7 +29,7 @@ export default function Contact() {
   };
 
   return (
-    <main>
+    <main className="container">
       <h2>Contact Us</h2>
       <form onSubmit={handleSubmit}>
         <input

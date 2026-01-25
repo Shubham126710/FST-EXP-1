@@ -8,6 +8,7 @@ export default function Footer() {
         <p>
           Built with React | Deployed with Git
         </p>
+        <p style={{ marginTop: '0.5rem', fontWeight: 'bold' }}>Designed by Shubham</p>
         <div className="social-links">
           <a href="https://github.com">GitHub</a>
           <a href="https://linkedin.com">LinkedIn</a>

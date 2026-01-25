@@ -28,7 +28,7 @@ export default function About() {
   if (error) return <p>Error: {error}</p>;
 
   return (
-    <main>
+    <main className="container">
       <h2>About Page</h2>
       <p>Fetching API data demonstration</p>
 
@@ -40,6 +40,8 @@ export default function About() {
           ))}
         </ul>
       </section>
+
+      <p style={{ marginTop: '2rem', fontStyle: 'italic', fontWeight: 'bold' }}>Designed by Shubham</p>
     </main>
   );
 }

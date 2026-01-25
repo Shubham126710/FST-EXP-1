@@ -10,7 +10,7 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="home-page">
+    <main className="home-page container">
       <h2>greetings!</h2>
       <p>This is our initial!</p>
       <button onClick={() => setCount(count + 1)}>
